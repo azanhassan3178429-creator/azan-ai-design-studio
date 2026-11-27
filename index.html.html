@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AZAN AI DESIGN STUDIO</title>
+<meta name="description" content="Professional designs for businesses, birthdays, YouTube and social media.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#090909;color:#f7f2e8}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #4b3a16}
+.logo{font-weight:800;letter-spacing:1.5px;color:#e8bd55;font-size:20px}
+.hero{text-align:center;padding:75px 18px 55px;background:radial-gradient(ellipse at top,#34270d 0%,#090909 65%)}
+h1{font-size:clamp(34px,6vw,58px);margin:0 0 15px;color:#f0c65e}
+.hero p{color:#d5d0c4;font-size:18px;line-height:1.6;max-width:650px;margin:0 auto 25px}
+.btn{display:inline-block;background:#e8bd55;color:#111;text-decoration:none;padding:14px 23px;border-radius:7px;font-weight:bold}
+section{max-width:1050px;margin:auto;padding:40px 20px}
+h2{text-align:center;color:#e8bd55;font-size:30px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}
+.service{background:#171717;border:1px solid #5c481e;border-radius:12px;padding:22px;text-align:center}
+.service h3{color:#f0c65e;margin:0 0 8px}.service p{color:#c8c3b8;margin:0;line-height:1.5}
+form{max-width:650px;margin:auto;background:#171717;border:1px solid #5c481e;border-radius:14px;padding:25px}
+label{display:block;margin:15px 0 7px;color:#f0c65e;font-weight:bold}
+input,select,textarea{width:100%;padding:13px;border-radius:7px;border:1px solid #62532f;background:#0d0d0d;color:white;font-size:15px}
+textarea{min-height:110px;resize:vertical}
+button{width:100%;margin-top:20px;padding:15px;background:#e8bd55;border:0;border-radius:7px;font-size:16px;font-weight:bold;cursor:pointer}
+.note{text-align:center;color:#aaa;font-size:13px;line-height:1.5}
+footer{text-align:center;padding:25px;color:#999;border-top:1px solid #3d321b}
+</style>
+</head>
+<body>
+<header><div class="logo">AZAN AI DESIGN STUDIO</div><div>Creative Designs</div></header>
+<div class="hero">
+<h1>Bring Your Ideas to Life</h1>
+<p>Professional and creative designs for your business, YouTube channel, special events and social media.</p>
+<a class="btn" href="#order">Place Your Order</a>
+</div>
+<section>
+<h2>Our Design Services</h2>
+<div class="services">
+<div class="service"><h3>Business Posters</h3><p>Promotional posters for shops and businesses.</p></div>
+<div class="service"><h3>Birthday Invitations</h3><p>Special invitation designs for celebrations.</p></div>
+<div class="service"><h3>YouTube Thumbnails</h3><p>Eye-catching thumbnails for your videos.</p></div>
+<div class="service"><h3>Logo Design</h3><p>Creative logos for brands and channels.</p></div>
+<div class="service"><h3>Social Media Posts</h3><p>Posts for Instagram, Facebook and more.</p></div>
+<div class="service"><h3>Flyers & Brochures</h3><p>Clear and attractive promotional designs.</p></div>
+</div>
+</section>
+<section id="order">
+<h2>Place Your Order</h2>
+<form id="orderForm">
+<label for="customer">Your Name *</label>
+<input id="customer" required placeholder="Enter your name">
+<label for="phone">Your WhatsApp Number *</label>
+<input id="phone" required type="tel" placeholder="Enter your WhatsApp number">
+<label for="service">What design do you need? *</label>
+<select id="service" required>
+<option value="">Select a service</option>
+<option>Business Poster</option><option>Birthday Invitation</option><option>YouTube Thumbnail</option><option>Logo Design</option><option>Social Media Post</option><option>Flyer / Brochure</option><option>Other Custom Design</option>
+</select>
+<label for="deadline">When do you need it?</label>
+<select id="deadline"><option>Flexible</option><option>Within 2–3 days</option><option>Within a week</option><option>Urgent (please confirm first)</option></select>
+<label for="details">Describe your design *</label>
+<textarea id="details" required placeholder="Tell us what you want in your design, colours, text and other details."></textarea>
+<label for="budget">Your budget (optional)</label>
+<input id="budget" placeholder="Enter your budget (optional)">
+<button type="submit">SEND ORDER ON WHATSAPP</button>
+<p class="note">Your order details will open in WhatsApp. Please check the message and press Send to submit your order.</p>
+</form>
+</section>
+<footer>© 2026 AZAN AI DESIGN STUDIO. All rights reserved.</footer>
+<script>
+const STUDIO_WHATSAPP_NUMBER = "923133178429";
+document.getElementById("orderForm").addEventListener("submit", function(e){
+ e.preventDefault();
+ const message = `New Design Order - AZAN AI DESIGN STUDIO\n\nCustomer Name: ${document.getElementById("customer").value}\nCustomer WhatsApp: ${document.getElementById("phone").value}\nDesign Needed: ${document.getElementById("service").value}\nDeadline: ${document.getElementById("deadline").value}\nDesign Details: ${document.getElementById("details").value}\nBudget: ${document.getElementById("budget").value || "Not provided"}`;
+ window.open(`https://wa.me/${STUDIO_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`, "_blank");
+});
+</script>
+</body>
+</html>
