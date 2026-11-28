@@ -11,148 +11,82 @@ html{scroll-behavior:smooth}
 body{margin:0;background:#090909;color:#f7f2e8;font-family:Arial,sans-serif}
 body.loading{overflow:hidden}
 
-/* ROYAL LOADING SCREEN */
 #loadingScreen{
- position:fixed;
- inset:0;
- z-index:99999;
- display:flex;
- align-items:center;
- justify-content:center;
- flex-direction:column;
- text-align:center;
- padding:20px;
+ position:fixed;inset:0;z-index:99999;
+ display:flex;align-items:center;justify-content:center;
+ flex-direction:column;text-align:center;padding:20px;
  background:radial-gradient(ellipse at center,#38290d 0%,#15100a 45%,#050505 100%);
- opacity:1;
- visibility:visible;
+ opacity:1;visibility:visible;
  transition:opacity .8s ease,visibility .8s ease;
 }
-#loadingScreen.hide{
- opacity:0;
- visibility:hidden;
- pointer-events:none;
-}
+#loadingScreen.hide{opacity:0;visibility:hidden;pointer-events:none}
 .loading-frame{
- width:190px;
- height:190px;
- padding:7px;
- border-radius:50%;
+ width:190px;height:190px;padding:7px;border-radius:50%;
  background:linear-gradient(135deg,#fff0a6,#c18a25,#ffe58a,#8d5d12);
  box-shadow:0 0 25px #d6a83c,0 0 60px #c18a2577;
  animation:royalGlow 2s infinite alternate;
 }
 .loading-frame img{
- width:100%;
- height:100%;
- display:block;
- object-fit:cover;
- border-radius:50%;
- border:4px solid #090909;
+ width:100%;height:100%;display:block;object-fit:cover;
+ border-radius:50%;border:4px solid #090909;
 }
 @keyframes royalGlow{
  from{box-shadow:0 0 15px #d6a83c,0 0 30px #c18a2555}
  to{box-shadow:0 0 35px #ffe58a,0 0 75px #c18a25}
 }
-.loading-welcome{
- color:#e8bd55;
- font-size:12px;
- letter-spacing:4px;
- margin-top:30px;
-}
+.loading-welcome{color:#e8bd55;font-size:12px;letter-spacing:4px;margin-top:30px}
 .loading-name{
- color:#f3ca66;
- font-size:clamp(32px,6vw,48px);
- font-weight:900;
- letter-spacing:5px;
- margin:12px 0;
+ color:#f3ca66;font-size:clamp(32px,6vw,48px);
+ font-weight:900;letter-spacing:5px;margin:12px 0;
  text-shadow:0 0 20px #c99a3c;
 }
 .loading-line{
- width:100px;
- height:2px;
+ width:100px;height:2px;
  background:linear-gradient(90deg,transparent,#e8bd55,transparent);
  margin:10px auto 25px;
 }
-.loading-message{
- color:#ddd0ad;
- font-size:13px;
- letter-spacing:2px;
- margin-bottom:16px;
-}
+.loading-message{color:#ddd0ad;font-size:13px;letter-spacing:2px;margin-bottom:16px}
 .loading-track{
- width:min(300px,80vw);
- height:8px;
- background:#302514;
- border:1px solid #856323;
- border-radius:20px;
- overflow:hidden;
+ width:min(300px,80vw);height:8px;background:#302514;
+ border:1px solid #856323;border-radius:20px;overflow:hidden;
 }
 .loading-progress{
- width:0%;
- height:100%;
- border-radius:20px;
+ width:0%;height:100%;border-radius:20px;
  background:linear-gradient(90deg,#9c6b16,#fff0a6,#e8bd55);
  box-shadow:0 0 15px #e8bd55;
  animation:loadingFill 15s linear forwards;
 }
-@keyframes loadingFill{
- from{width:0%}
- to{width:100%}
-}
-.loading-footer{
- color:#a88b4c;
- font-size:11px;
- letter-spacing:3px;
- margin-top:20px;
-}
+@keyframes loadingFill{from{width:0%}to{width:100%}}
+.loading-footer{color:#a88b4c;font-size:11px;letter-spacing:3px;margin-top:20px}
 
-/* HEADER */
 header{
- padding:18px 6%;
- display:flex;
- justify-content:space-between;
- align-items:center;
- flex-wrap:wrap;
- gap:12px;
- background:#0b0b0b;
- border-bottom:1px solid #59451b;
- position:sticky;
- top:0;
- z-index:5
+ padding:18px 6%;display:flex;justify-content:space-between;
+ align-items:center;flex-wrap:wrap;gap:12px;background:#0b0b0b;
+ border-bottom:1px solid #59451b;position:sticky;top:0;z-index:5
 }
 .logo{font-weight:900;color:#e8bd55;letter-spacing:1px}
 nav{display:flex;gap:15px;flex-wrap:wrap}
 nav a{color:white;text-decoration:none;font-size:14px}
 nav a:hover{color:#e8bd55}
 
-/* AZAN SAHAB INTRODUCTION */
 .intro{
- padding:65px 20px;
- text-align:center;
+ padding:65px 20px;text-align:center;
  background:radial-gradient(ellipse at center,#38290d 0%,#15100a 45%,#080808 100%);
  border-bottom:1px solid #59451b;
 }
 .profile-frame{
- width:190px;height:190px;
- margin:0 auto 22px;
- padding:6px;
+ width:190px;height:190px;margin:0 auto 22px;padding:6px;
  border-radius:50%;
  background:linear-gradient(135deg,#fff0a6,#c18a25,#ffe58a,#8d5d12);
  box-shadow:0 0 25px #d6a83c88,0 0 55px #c18a2544;
 }
 .profile-frame img{
- width:100%;height:100%;
- border-radius:50%;
- object-fit:cover;
- border:3px solid #090909;
- display:block;
+ width:100%;height:100%;border-radius:50%;
+ object-fit:cover;border:3px solid #090909;display:block;
 }
 .intro h2{
- color:#f3ca66;
- font-size:clamp(30px,5vw,46px);
- letter-spacing:4px;
- margin:12px 0;
- text-shadow:0 0 15px #c99a3c66;
+ color:#f3ca66;font-size:clamp(30px,5vw,46px);
+ letter-spacing:4px;margin:12px 0;text-shadow:0 0 15px #c99a3c66;
 }
 .intro .royal-line{
  width:100px;height:2px;
@@ -160,97 +94,57 @@ nav a:hover{color:#e8bd55}
  margin:18px auto;
 }
 .intro p{
- max-width:680px;
- margin:0 auto;
- color:#ded3b9;
- line-height:1.9;
- font-size:15px;
+ max-width:680px;margin:0 auto;color:#ded3b9;
+ line-height:1.9;font-size:15px;
 }
 .intro .welcome{
- color:#e8bd55;
- font-size:13px;
- letter-spacing:3px;
- font-weight:bold;
- margin-bottom:12px;
+ color:#e8bd55;font-size:13px;letter-spacing:3px;
+ font-weight:bold;margin-bottom:12px;
 }
 .intro .intro-tag{
- display:inline-block;
- margin-top:20px;
- padding:10px 20px;
- border:1px solid #a77c2d;
- border-radius:30px;
- color:#f0ce7a;
- font-size:12px;
- letter-spacing:2px;
+ display:inline-block;margin-top:20px;padding:10px 20px;
+ border:1px solid #a77c2d;border-radius:30px;
+ color:#f0ce7a;font-size:12px;letter-spacing:2px;
 }
 
-/* MAIN WEBSITE */
 .hero{
- text-align:center;
- padding:75px 18px;
+ text-align:center;padding:75px 18px;
  background:radial-gradient(ellipse at top,#3b2b0d,#090909 70%)
 }
 .hero h1{font-size:clamp(34px,6vw,58px);color:#f0c65e;margin:0 0 14px}
 .hero p{color:#ddd;line-height:1.7;max-width:650px;margin:0 auto 25px}
 .btn{
- display:inline-block;
- background:#e8bd55;
- color:#111;
- padding:13px 22px;
- border:0;
- border-radius:7px;
- text-decoration:none;
- font-weight:bold;
- cursor:pointer
+ display:inline-block;background:#e8bd55;color:#111;padding:13px 22px;
+ border:0;border-radius:7px;text-decoration:none;font-weight:bold;cursor:pointer
 }
 section{max-width:1100px;margin:auto;padding:40px 20px}
 h2{text-align:center;color:#e8bd55;font-size:29px}
 .sub{text-align:center;color:#aaa;line-height:1.6}
 .grid{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
- gap:15px;
- margin-top:25px
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+ gap:15px;margin-top:25px
 }
 .card{
- background:#171717;
- border:1px solid #5c481e;
- border-radius:12px;
- padding:20px;
- text-align:center
+ background:#171717;border:1px solid #5c481e;
+ border-radius:12px;padding:20px;text-align:center
 }
 .card h3{color:#f0c65e;margin:10px 0}
 .card p{color:#bbb;font-size:14px;line-height:1.5}
 .card button{
- width:100%;
- padding:12px;
- background:#e8bd55;
- border:0;
- border-radius:6px;
- font-weight:bold;
- cursor:pointer;
- margin-top:10px
+ width:100%;padding:12px;background:#e8bd55;border:0;
+ border-radius:6px;font-weight:bold;cursor:pointer;margin-top:10px
 }
 .card button:hover,.btn:hover{background:#ffda78}
 .emoji{font-size:32px}
 #styles,#designs{margin-top:30px}
 .back{
- background:#333;
- color:white;
- border:1px solid #777;
- padding:10px 15px;
- border-radius:6px;
- cursor:pointer
+ background:#333;color:white;border:1px solid #777;
+ padding:10px 15px;border-radius:6px;cursor:pointer
 }
 .preview{
- height:220px;
- border-radius:8px;
- padding:15px;
- display:flex;
- align-items:center;
- justify-content:center;
- text-align:center;
- margin-bottom:12px
+ height:220px;border-radius:8px;padding:15px;
+ display:flex;align-items:center;justify-content:center;
+ text-align:center;margin-bottom:12px
 }
 .preview div{width:100%;padding:12px}
 .preview h3{font-size:23px;margin:12px 0}
@@ -262,75 +156,35 @@ h2{text-align:center;color:#e8bd55;font-size:29px}
 .purple{background:linear-gradient(140deg,#21103c,#7045a2);color:white}
 .white{background:linear-gradient(140deg,#fff,#ccc);color:#171717}
 .design-card{
- background:#171717;
- border:1px solid #55421d;
- border-radius:12px;
- padding:12px
+ background:#171717;border:1px solid #55421d;border-radius:12px;padding:12px
 }
 .design-card h3{color:#e8bd55}
 .design-card p{color:#aaa;font-size:13px}
 .design-card button{
- width:100%;
- padding:12px;
- background:#e8bd55;
- border:0;
- border-radius:6px;
- font-weight:bold;
- cursor:pointer
+ width:100%;padding:12px;background:#e8bd55;
+ border:0;border-radius:6px;font-weight:bold;cursor:pointer
 }
 #selectedBox{
- display:none;
- background:#211a0c;
- border:1px solid #e8bd55;
- padding:15px;
- border-radius:10px;
- text-align:center;
- margin:20px auto;
- max-width:650px;
- color:#f5d276
+ display:none;background:#211a0c;border:1px solid #e8bd55;
+ padding:15px;border-radius:10px;text-align:center;
+ margin:20px auto;max-width:650px;color:#f5d276
 }
 form{
- max-width:650px;
- margin:auto;
- background:#171717;
- border:1px solid #5c481e;
- border-radius:14px;
- padding:25px
+ max-width:650px;margin:auto;background:#171717;
+ border:1px solid #5c481e;border-radius:14px;padding:25px
 }
-label{
- display:block;
- margin:15px 0 7px;
- color:#f0c65e;
- font-weight:bold
-}
+label{display:block;margin:15px 0 7px;color:#f0c65e;font-weight:bold}
 input,select,textarea{
- width:100%;
- padding:13px;
- border-radius:7px;
- border:1px solid #62532f;
- background:#0d0d0d;
- color:white;
- font-size:15px
+ width:100%;padding:13px;border-radius:7px;
+ border:1px solid #62532f;background:#0d0d0d;color:white;font-size:15px
 }
 textarea{min-height:100px}
 form button{
- width:100%;
- margin-top:20px;
- padding:15px;
- background:#e8bd55;
- border:0;
- border-radius:7px;
- font-size:16px;
- font-weight:bold;
- cursor:pointer
+ width:100%;margin-top:20px;padding:15px;background:#e8bd55;
+ border:0;border-radius:7px;font-size:16px;font-weight:bold;cursor:pointer
 }
 .note{text-align:center;color:#aaa;font-size:13px;line-height:1.6}
-footer{
- text-align:center;
- padding:25px;
- color:#999;
- border-top:1px solid #3d321b
-}
+footer{text-align:center;padding:25px;color:#999;border-top:1px solid #3d321b}
 @media(max-width:600px){
  header{justify-content:center}
  nav{justify-content:center}
@@ -344,18 +198,16 @@ footer{
 
 <body class="loading">
 
-<!-- 15 SECOND ROYAL LOADING SCREEN -->
+<!-- ROYAL LOADING SCREEN -->
 <div id="loadingScreen">
  <div class="loading-frame">
-  <img src="azan.jpg.jpeg" alt="Azan Sahab">
+  <img src="azan.jpg.jpeg.jpeg" alt="Azan Sahab">
  </div>
  <div class="loading-welcome">WELCOME TO</div>
  <div class="loading-name">AZAN SAHAB</div>
  <div class="loading-line"></div>
  <div class="loading-message">PREPARING YOUR ROYAL EXPERIENCE</div>
- <div class="loading-track">
-  <div class="loading-progress"></div>
- </div>
+ <div class="loading-track"><div class="loading-progress"></div></div>
  <div class="loading-footer">AZAN AI DESIGN STUDIO</div>
 </div>
 
@@ -370,10 +222,9 @@ footer{
  </nav>
 </header>
 
-<!-- AZAN SAHAB INTRODUCTION -->
 <section class="intro" id="introduction">
  <div class="profile-frame">
-  <img src="azan.jpg.jpeg" alt="Azan Sahab Profile Photo">
+  <img src="azan.jpg.jpeg.jpeg" alt="Azan Sahab Profile Photo">
  </div>
  <div class="welcome">WELCOME TO MY OFFICIAL WEBSITE</div>
  <h2>AZAN SAHAB</h2>
@@ -458,7 +309,6 @@ footer{
 <footer>© 2026 AZAN AI DESIGN STUDIO. All rights reserved.</footer>
 
 <script>
-/* LOADING SCREEN: 15 SECONDS */
 window.addEventListener("load",function(){
  setTimeout(function(){
   document.getElementById("loadingScreen").classList.add("hide");
