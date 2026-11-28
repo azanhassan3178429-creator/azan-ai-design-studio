@@ -4,131 +4,56 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AZAN AI DESIGN STUDIO</title>
-<meta name="description" content="Creative designs for businesses, birthdays, YouTube and social media.">
-
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{
- margin:0;background:#090909;color:#f7f2e8;
- font-family:Arial,sans-serif
-}
-header{
- padding:18px 6%;display:flex;justify-content:space-between;
- align-items:center;flex-wrap:wrap;gap:15px;
- border-bottom:1px solid #59451b;
- background:#0b0b0b;position:sticky;top:0;z-index:10
-}
-.logo{font-weight:900;color:#e8bd55;letter-spacing:1px;font-size:19px}
-nav{display:flex;gap:18px;flex-wrap:wrap}
-nav a{color:#eee;text-decoration:none;font-size:14px}
+body{margin:0;background:#090909;color:#f7f2e8;font-family:Arial,sans-serif}
+header{padding:18px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;background:#0b0b0b;border-bottom:1px solid #59451b;position:sticky;top:0;z-index:5}
+.logo{font-weight:900;color:#e8bd55;letter-spacing:1px}
+nav{display:flex;gap:15px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
 nav a:hover{color:#e8bd55}
-.hero{
- text-align:center;padding:85px 18px 70px;
- background:radial-gradient(ellipse at top,#3b2b0d,#090909 70%)
-}
-.hero h1{font-size:clamp(35px,6vw,60px);color:#f0c65e;margin:0 0 15px}
-.hero p{max-width:650px;margin:0 auto 28px;color:#d5d0c4;line-height:1.7;font-size:17px}
-.btn{
- display:inline-block;background:#e8bd55;color:#111;
- text-decoration:none;padding:14px 24px;border-radius:7px;
- font-weight:bold;border:0;cursor:pointer
-}
-section{max-width:1150px;margin:auto;padding:45px 20px}
-h2{text-align:center;color:#e8bd55;font-size:30px}
-.section-text{text-align:center;color:#aaa;line-height:1.6;margin-bottom:28px}
-.services{
- display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
- gap:16px
-}
-.service{
- background:#171717;border:1px solid #5c481e;border-radius:12px;
- padding:23px;text-align:center;transition:.2s
-}
-.service:hover{transform:translateY(-4px);border-color:#e8bd55}
-.service .emoji{font-size:32px}
-.service h3{color:#f0c65e;margin:12px 0 8px}
-.service p{color:#bbb;line-height:1.5;font-size:14px}
-.service button{
- background:#e8bd55;border:0;border-radius:6px;
- padding:11px 16px;font-weight:bold;cursor:pointer;margin-top:12px
-}
-.gallery-section{border-top:1px solid #302716}
-.gallery-heading{text-align:center;color:#e8bd55;font-size:25px}
-.gallery-grid{
- display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
- gap:18px;margin-top:25px
-}
-.design-card{
- background:#171717;border:1px solid #4c3c1d;border-radius:12px;
- overflow:hidden;transition:.2s
-}
-.design-card:hover{transform:translateY(-4px);border-color:#e8bd55}
-.preview{
- height:230px;margin:12px;border-radius:8px;
- display:flex;align-items:center;justify-content:center;
- text-align:center;padding:15px;overflow:hidden;position:relative
-}
-.preview-inner{width:100%;height:100%;display:flex;flex-direction:column;
- justify-content:center;align-items:center;padding:12px}
-.preview .small{font-size:10px;letter-spacing:2px}
+.hero{text-align:center;padding:75px 18px;background:radial-gradient(ellipse at top,#3b2b0d,#090909 70%)}
+.hero h1{font-size:clamp(34px,6vw,58px);color:#f0c65e;margin:0 0 14px}
+.hero p{color:#ddd;line-height:1.7;max-width:650px;margin:0 auto 25px}
+.btn{display:inline-block;background:#e8bd55;color:#111;padding:13px 22px;border:0;border-radius:7px;text-decoration:none;font-weight:bold;cursor:pointer}
+section{max-width:1100px;margin:auto;padding:40px 20px}
+h2{text-align:center;color:#e8bd55;font-size:29px}
+.sub{text-align:center;color:#aaa;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px;margin-top:25px}
+.card{background:#171717;border:1px solid #5c481e;border-radius:12px;padding:20px;text-align:center}
+.card h3{color:#f0c65e;margin:10px 0}
+.card p{color:#bbb;font-size:14px;line-height:1.5}
+.card button{width:100%;padding:12px;background:#e8bd55;border:0;border-radius:6px;font-weight:bold;cursor:pointer;margin-top:10px}
+.card button:hover,.btn:hover{background:#ffda78}
+.emoji{font-size:32px}
+#styles,#designs{margin-top:30px}
+.back{background:#333;color:white;border:1px solid #777;padding:10px 15px;border-radius:6px;cursor:pointer}
+.preview{height:220px;border-radius:8px;padding:15px;display:flex;align-items:center;justify-content:center;text-align:center;margin-bottom:12px}
+.preview div{width:100%;padding:12px}
 .preview h3{font-size:23px;margin:12px 0}
-.preview p{font-size:12px;margin:4px 0}
-.preview .line{width:55px;height:3px;margin:9px auto}
-.theme-gold{background:linear-gradient(140deg,#080808,#38290c);color:#f5d276}
-.theme-gold .line{background:#e8bd55}
-.theme-blue{background:linear-gradient(140deg,#07152e,#1475a0);color:white}
-.theme-blue .line{background:#65d7ff}
-.theme-pink{background:linear-gradient(140deg,#42132c,#c34c78);color:white}
-.theme-pink .line{background:#ffc0d7}
-.theme-green{background:linear-gradient(140deg,#092b20,#347a50);color:#f3ffe9}
-.theme-green .line{background:#c6ed9d}
-.theme-purple{background:linear-gradient(140deg,#21103c,#7045a2);color:white}
-.theme-purple .line{background:#e1b7ff}
-.theme-white{background:linear-gradient(140deg,#fff,#ddd);color:#181818}
-.theme-white .line{background:#b28b32}
-.card-info{padding:4px 15px 16px}
-.card-info h3{color:#e8bd55;margin:8px 0}
-.card-info p{color:#aaa;font-size:13px}
-.card-info button{
- width:100%;padding:12px;background:#e8bd55;border:0;
- border-radius:6px;font-weight:bold;cursor:pointer
-}
-.selected{
- border:2px solid #e8bd55;
- box-shadow:0 0 15px #9b772c55
-}
-#selectedBox{
- display:none;background:#201a0c;border:1px solid #e8bd55;
- border-radius:10px;padding:15px;margin:20px auto;
- max-width:650px;text-align:center;color:#f5d276
-}
-form{
- max-width:650px;margin:auto;background:#171717;
- border:1px solid #5c481e;border-radius:14px;padding:25px
-}
+.preview p{font-size:12px}
+.gold{background:linear-gradient(140deg,#080808,#604817);color:#ffe29a}
+.blue{background:linear-gradient(140deg,#07152e,#1475a0);color:white}
+.pink{background:linear-gradient(140deg,#42132c,#c34c78);color:white}
+.green{background:linear-gradient(140deg,#092b20,#347a50);color:white}
+.purple{background:linear-gradient(140deg,#21103c,#7045a2);color:white}
+.white{background:linear-gradient(140deg,#fff,#ccc);color:#171717}
+.design-card{background:#171717;border:1px solid #55421d;border-radius:12px;padding:12px}
+.design-card h3{color:#e8bd55}
+.design-card p{color:#aaa;font-size:13px}
+.design-card button{width:100%;padding:12px;background:#e8bd55;border:0;border-radius:6px;font-weight:bold;cursor:pointer}
+#selectedBox{display:none;background:#211a0c;border:1px solid #e8bd55;padding:15px;border-radius:10px;text-align:center;margin:20px auto;max-width:650px;color:#f5d276}
+form{max-width:650px;margin:auto;background:#171717;border:1px solid #5c481e;border-radius:14px;padding:25px}
 label{display:block;margin:15px 0 7px;color:#f0c65e;font-weight:bold}
-input,select,textarea{
- width:100%;padding:13px;border-radius:7px;
- border:1px solid #62532f;background:#0d0d0d;
- color:white;font-size:15px
-}
-textarea{min-height:110px;resize:vertical}
-form button{
- width:100%;margin-top:20px;padding:15px;
- background:#e8bd55;border:0;border-radius:7px;
- font-size:16px;font-weight:bold;cursor:pointer
-}
+input,select,textarea{width:100%;padding:13px;border-radius:7px;border:1px solid #62532f;background:#0d0d0d;color:white;font-size:15px}
+textarea{min-height:100px}
+form button{width:100%;margin-top:20px;padding:15px;background:#e8bd55;border:0;border-radius:7px;font-size:16px;font-weight:bold;cursor:pointer}
 .note{text-align:center;color:#aaa;font-size:13px;line-height:1.6}
 footer{text-align:center;padding:25px;color:#999;border-top:1px solid #3d321b}
-@media(max-width:600px){
- header{justify-content:center}
- nav{justify-content:center}
- .hero{padding:60px 15px}
-}
+@media(max-width:600px){header{justify-content:center}nav{justify-content:center}.hero{padding:55px 15px}}
 </style>
 </head>
-
 <body>
 
 <header>
@@ -137,75 +62,31 @@ footer{text-align:center;padding:25px;color:#999;border-top:1px solid #3d321b}
   <a href="#home">Home</a>
   <a href="#services">Services</a>
   <a href="#portfolio">Portfolio</a>
-  <a href="#order">Contact / Order</a>
+  <a href="#order">Order</a>
  </nav>
 </header>
 
 <div class="hero" id="home">
  <h1>Bring Your Ideas to Life</h1>
- <p>Professional and creative designs for your business, YouTube channel, special events and social media.</p>
- <a class="btn" href="#services">Explore Designs</a>
+ <p>Choose your service, explore different styles, select a design and place your order easily.</p>
+ <a class="btn" href="#services">Explore Services</a>
 </div>
 
 <section id="services">
- <h2>Our Design Services</h2>
- <p class="section-text">Choose a service to explore its sample designs.</p>
-
- <div class="services">
-  <div class="service">
-   <div class="emoji">🏢</div>
-   <h3>Business Poster</h3>
-   <p>Professional promotional posters for shops and businesses.</p>
-   <button onclick="showGallery('Business Poster')">View Designs</button>
-  </div>
-
-  <div class="service">
-   <div class="emoji">🎂</div>
-   <h3>Birthday Invitation</h3>
-   <p>Beautiful invitation designs for special celebrations.</p>
-   <button onclick="showGallery('Birthday Invitation')">View Designs</button>
-  </div>
-
-  <div class="service">
-   <div class="emoji">▶️</div>
-   <h3>YouTube Thumbnail</h3>
-   <p>Attractive thumbnails for your YouTube videos.</p>
-   <button onclick="showGallery('YouTube Thumbnail')">View Designs</button>
-  </div>
-
-  <div class="service">
-   <div class="emoji">✨</div>
-   <h3>Logo Design</h3>
-   <p>Creative identity designs for brands and channels.</p>
-   <button onclick="showGallery('Logo Design')">View Designs</button>
-  </div>
-
-  <div class="service">
-   <div class="emoji">📱</div>
-   <h3>Social Media Post</h3>
-   <p>Creative posts for Instagram, Facebook and more.</p>
-   <button onclick="showGallery('Social Media Post')">View Designs</button>
-  </div>
-
-  <div class="service">
-   <div class="emoji">📄</div>
-   <h3>Flyer / Brochure</h3>
-   <p>Attractive promotional flyers and brochures.</p>
-   <button onclick="showGallery('Flyer / Brochure')">View Designs</button>
-  </div>
- </div>
+ <h2>Choose Your Design Service</h2>
+ <p class="sub">Click any service to see 6 different categories.</p>
+ <div class="grid" id="serviceList"></div>
 </section>
 
-<section id="portfolio" class="gallery-section">
- <h2>Design Portfolio</h2>
- <p class="section-text">Explore sample designs and select the one you like.</p>
- <div id="gallery">
-  <p class="section-text">Choose any service above to see its designs.</p>
- </div>
+<section id="portfolio">
+ <h2 id="galleryTitle">Explore Design Categories</h2>
+ <p class="sub" id="galleryText">First choose a service above.</p>
+ <div id="styles"></div>
+ <div id="designs"></div>
 </section>
 
 <div id="selectedBox">
- <strong>Selected Design:</strong>
+ <b>Selected Design:</b>
  <span id="selectedName"></span>
  <br><br>
  <a class="btn" href="#order">Continue to Order</a>
@@ -213,8 +94,7 @@ footer{text-align:center;padding:25px;color:#999;border-top:1px solid #3d321b}
 
 <section id="order">
  <h2>Place Your Order</h2>
- <p class="section-text">Fill in your details and send your order through WhatsApp.</p>
-
+ <p class="sub">Fill in your details and send your order through WhatsApp.</p>
  <form id="orderForm">
   <label for="customer">Your Name *</label>
   <input id="customer" required placeholder="Enter your name">
@@ -243,7 +123,7 @@ footer{text-align:center;padding:25px;color:#999;border-top:1px solid #3d321b}
   </select>
 
   <label for="details">Describe your design *</label>
-  <textarea id="details" required placeholder="Tell us what you want, colours, text and other details."></textarea>
+  <textarea id="details" required placeholder="Write your text, colours and other requirements."></textarea>
 
   <label for="budget">Your budget (optional)</label>
   <input id="budget" placeholder="Enter your budget">
@@ -253,129 +133,145 @@ footer{text-align:center;padding:25px;color:#999;border-top:1px solid #3d321b}
  </form>
 </section>
 
-<footer>
- © 2026 AZAN AI DESIGN STUDIO. All rights reserved.
-</footer>
+<footer>© 2026 AZAN AI DESIGN STUDIO. All rights reserved.</footer>
 
 <script>
 const STUDIO_WHATSAPP_NUMBER = "923133178429";
 
-const designs = {
- "Business Poster": [
-  {name:"Luxury Gold Business",theme:"theme-gold",title:"YOUR BRAND",sub:"MAKE YOUR BUSINESS SHINE",tag:"PREMIUM DESIGN"},
-  {name:"Modern Blue Promotion",theme:"theme-blue",title:"BIG SALE",sub:"GREAT DEALS FOR YOU",tag:"SPECIAL OFFER"},
-  {name:"Classic Green Business",theme:"theme-green",title:"NEW ARRIVAL",sub:"QUALITY YOU CAN TRUST",tag:"SHOP NOW"}
- ],
- "Birthday Invitation": [
-  {name:"Golden Birthday Party",theme:"theme-gold",title:"HAPPY BIRTHDAY",sub:"YOU ARE INVITED",tag:"SPECIAL CELEBRATION"},
-  {name:"Pink Birthday Invitation",theme:"theme-pink",title:"LET'S CELEBRATE",sub:"JOIN OUR PARTY",tag:"YOU ARE INVITED"},
-  {name:"Royal Purple Birthday",theme:"theme-purple",title:"BIRTHDAY PARTY",sub:"A DAY TO REMEMBER",tag:"SAVE THE DATE"}
- ],
- "YouTube Thumbnail": [
-  {name:"Gaming Thumbnail",theme:"theme-purple",title:"EPIC GAME!",sub:"WATCH NOW",tag:"NEW VIDEO"},
-  {name:"Breaking News Thumbnail",theme:"theme-blue",title:"BIG UPDATE!",sub:"ALL THE DETAILS",tag:"LATEST NEWS"},
-  {name:"Luxury Story Thumbnail",theme:"theme-gold",title:"THE BIG STORY",sub:"YOU MUST SEE THIS",tag:"EXCLUSIVE"}
- ],
- "Logo Design": [
-  {name:"Golden Royal Logo",theme:"theme-gold",title:"YOUR BRAND",sub:"ROYAL IDENTITY",tag:"EST. 2026"},
-  {name:"Modern Blue Logo",theme:"theme-blue",title:"BRAND NAME",sub:"CREATIVE STUDIO",tag:"MODERN LOGO"},
-  {name:"Minimal White Logo",theme:"theme-white",title:"YOUR LOGO",sub:"SIMPLE & CLASSIC",tag:"BRAND IDENTITY"}
- ],
- "Social Media Post": [
-  {name:"Golden Social Post",theme:"theme-gold",title:"NEW POST",sub:"MAKE AN IMPACT",tag:"FOLLOW US"},
-  {name:"Pink Special Offer",theme:"theme-pink",title:"SPECIAL OFFER",sub:"DON'T MISS OUT",tag:"LIMITED TIME"},
-  {name:"Green Business Update",theme:"theme-green",title:"WE ARE OPEN",sub:"WELCOME EVERYONE",tag:"VISIT TODAY"}
- ],
- "Flyer / Brochure": [
-  {name:"Luxury Gold Flyer",theme:"theme-gold",title:"OUR SERVICES",sub:"QUALITY & TRUST",tag:"CONTACT US"},
-  {name:"Blue Business Flyer",theme:"theme-blue",title:"WELCOME",sub:"DISCOVER OUR WORK",tag:"LEARN MORE"},
-  {name:"Purple Event Brochure",theme:"theme-purple",title:"SPECIAL EVENT",sub:"JOIN US TODAY",tag:"SAVE THE DATE"}
- ]
-};
+const services = [
+ {name:"Business Poster",emoji:"🏢",styles:["Luxury Gold Poster","Sale & Discount","Restaurant Poster","Shop Promotion","Corporate Poster","Modern Business"]},
+ {name:"Birthday Invitation",emoji:"🎂",styles:["Kids Birthday","Royal Gold Birthday","Floral Invitation","Pink Birthday","Simple Elegant","Surprise Party"]},
+ {name:"YouTube Thumbnail",emoji:"▶️",styles:["Gaming Thumbnail","Vlog Thumbnail","Islamic Video","News Thumbnail","Funny Video","Luxury Story"]},
+ {name:"Logo Design",emoji:"✨",styles:["Luxury Logo","Minimal Logo","Gaming Logo","Business Logo","Modern Letter Logo","3D Style Logo"]},
+ {name:"Social Media Post",emoji:"📱",styles:["Sale Announcement","Business Promotion","Quote Post","Food Promotion","Product Post","Event Announcement"]},
+ {name:"Flyer / Brochure",emoji:"📄",styles:["Business Flyer","Restaurant Flyer","Event Flyer","Product Brochure","Service Brochure","Modern Corporate"]}
+];
 
-let selectedDesign = "";
+const themes=["gold","blue","pink","green","purple","white"];
+let currentService="";
+let currentStyle="";
+let selectedDesign="";
 
-function showGallery(serviceName){
- const gallery = document.getElementById("gallery");
- const items = designs[serviceName];
+const serviceList=document.getElementById("serviceList");
 
- if(!items) return;
+services.forEach((service,index)=>{
+ const card=document.createElement("div");
+ card.className="card";
+ card.innerHTML=`
+  <div class="emoji">${service.emoji}</div>
+  <h3>${service.name}</h3>
+  <p>Explore 6 categories and find a style you like.</p>
+  <button type="button" onclick="showStyles(${index})">VIEW 6 OPTIONS</button>`;
+ serviceList.appendChild(card);
+});
 
- let html = `<h3 class="gallery-heading">${serviceName} Designs</h3>
- <p class="section-text">Select the sample design you like.</p>
- <div class="gallery-grid">`;
+function showStyles(index){
+ const service=services[index];
+ currentService=service.name;
+ currentStyle="";
+ selectedDesign="";
+ document.getElementById("selectedBox").style.display="none";
+ document.getElementById("service").value=currentService;
+ document.getElementById("galleryTitle").textContent=currentService+" – Choose a Style";
+ document.getElementById("galleryText").textContent="Choose one of these 6 categories to see sample designs.";
 
- items.forEach((design,index)=>{
-  const isSelected = selectedDesign === design.name;
-  html += `
-   <div class="design-card ${isSelected ? "selected" : ""}">
-    <div class="preview ${design.theme}">
-     <div class="preview-inner">
-      <div class="small">${design.tag}</div>
-      <div class="line"></div>
-      <h3>${design.title}</h3>
-      <p>${design.sub}</p>
-      <div class="line"></div>
-      <div class="small">AZAN DESIGN STUDIO</div>
-     </div>
-    </div>
-    <div class="card-info">
-     <h3>${design.name}</h3>
-     <p>Sample ${index+1} · ${serviceName}</p>
-     <button onclick="selectDesign('${serviceName}','${design.name}')">
-      ${isSelected ? "Selected ✓" : "SELECT THIS DESIGN"}
-     </button>
-    </div>
+ let html=`<div><button class="back" onclick="backToServices()">← Back to Services</button></div><div class="grid">`;
+ service.styles.forEach((style,i)=>{
+  html+=`
+   <div class="card">
+    <div class="emoji">${["🌟","🎨","🔥","💎","🖼️","✨"][i]}</div>
+    <h3>${style}</h3>
+    <p>Explore sample designs in this category.</p>
+    <button type="button" onclick="showDesigns(${index},${i})">VIEW DESIGNS</button>
    </div>`;
  });
-
- html += `</div>`;
- gallery.innerHTML = html;
+ html+="</div>";
+ document.getElementById("styles").innerHTML=html;
+ document.getElementById("designs").innerHTML="";
  document.getElementById("portfolio").scrollIntoView({behavior:"smooth"});
 }
 
-function selectDesign(serviceName,designName){
- selectedDesign = designName;
- document.getElementById("service").value = serviceName;
- document.getElementById("selectedName").textContent = designName;
- document.getElementById("selectedBox").style.display = "block";
- showGallery(serviceName);
+function backToServices(){
+ document.getElementById("styles").innerHTML="";
+ document.getElementById("designs").innerHTML="";
+ document.getElementById("galleryTitle").textContent="Explore Design Categories";
+ document.getElementById("galleryText").textContent="First choose a service above.";
+ document.getElementById("services").scrollIntoView({behavior:"smooth"});
+}
+
+function showDesigns(serviceIndex,styleIndex){
+ const service=services[serviceIndex];
+ currentService=service.name;
+ currentStyle=service.styles[styleIndex];
+ selectedDesign="";
+ document.getElementById("selectedBox").style.display="none";
+
+ let html=`
+ <div>
+  <button class="back" onclick="showStyles(${serviceIndex})">← Back to 6 Options</button>
+ </div>
+ <h3 style="text-align:center;color:#e8bd55">${currentStyle} – Sample Designs</h3>
+ <p class="sub">Choose the sample you like. These are demo previews.</p>
+ <div class="grid">`;
+
+ for(let i=0;i<6;i++){
+  const designName=currentStyle+" - Sample "+(i+1);
+  const theme=themes[i];
+  html+=`
+   <div class="design-card">
+    <div class="preview ${theme}">
+     <div>
+      <small>AZAN DESIGN STUDIO</small>
+      <h3>${currentStyle.toUpperCase()}</h3>
+      <p>${["YOUR BRAND, YOUR STYLE","MAKE IT SPECIAL","CREATIVE DESIGN","QUALITY & STYLE","MAKE AN IMPACT","DESIGNED FOR YOU"][i]}</p>
+      <small>SAMPLE DESIGN ${i+1}</small>
+     </div>
+    </div>
+    <h3>Sample Design ${i+1}</h3>
+    <p>${currentStyle}</p>
+    <button type="button" onclick="selectDesign('${designName}')">SELECT THIS DESIGN</button>
+   </div>`;
+ }
+ html+="</div>";
+ document.getElementById("designs").innerHTML=html;
+ document.getElementById("designs").scrollIntoView({behavior:"smooth"});
+}
+
+function selectDesign(name){
+ selectedDesign=name;
+ document.getElementById("selectedName").textContent=name;
+ document.getElementById("selectedBox").style.display="block";
+ document.getElementById("service").value=currentService;
  document.getElementById("selectedBox").scrollIntoView({behavior:"smooth",block:"center"});
 }
 
 document.getElementById("service").addEventListener("change",function(){
- selectedDesign = "";
- document.getElementById("selectedBox").style.display = "none";
+ selectedDesign="";
+ currentService=this.value;
+ document.getElementById("selectedBox").style.display="none";
 });
 
 document.getElementById("orderForm").addEventListener("submit",function(e){
  e.preventDefault();
 
- const customer = document.getElementById("customer").value.trim();
- const phone = document.getElementById("phone").value.trim();
- const service = document.getElementById("service").value;
- const deadline = document.getElementById("deadline").value;
- const details = document.getElementById("details").value.trim();
- const budget = document.getElementById("budget").value.trim() || "Not provided";
-
- const message =
+ const message=
 `NEW DESIGN ORDER - AZAN AI DESIGN STUDIO
 
-Customer Name: ${customer}
-Customer WhatsApp: ${phone}
-Design Needed: ${service}
+Customer Name: ${document.getElementById("customer").value}
+Customer WhatsApp: ${document.getElementById("phone").value}
+Design Needed: ${document.getElementById("service").value}
+Selected Category: ${currentStyle || "Not selected"}
 Selected Sample: ${selectedDesign || "No sample selected"}
-Deadline: ${deadline}
+Deadline: ${document.getElementById("deadline").value}
 
 Design Details:
-${details}
+${document.getElementById("details").value}
 
-Budget: ${budget}`;
+Budget: ${document.getElementById("budget").value || "Not provided"}`;
 
- const whatsappURL = `https://wa.me/${STUDIO_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
- window.open(whatsappURL,"_blank");
+ const url="https://wa.me/"+STUDIO_WHATSAPP_NUMBER+"?text="+encodeURIComponent(message);
+ window.open(url,"_blank");
 });
 </script>
-
 </body>
 </html>
