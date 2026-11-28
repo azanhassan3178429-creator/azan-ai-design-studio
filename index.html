@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -22,13 +23,9 @@ body.loading{overflow:hidden}
  transition:opacity .8s ease,visibility .8s ease;
 }
 #loadingScreen.hide{opacity:0;visibility:hidden;pointer-events:none}
-
 #loadingScreen::before{
  content:"";position:absolute;inset:0;pointer-events:none;
- background:linear-gradient(180deg,
- rgba(255,224,145,.18) 0%,
- rgba(232,189,85,.07) 25%,
- transparent 65%);
+ background:linear-gradient(180deg,rgba(255,224,145,.18) 0%,rgba(232,189,85,.07) 25%,transparent 65%);
  clip-path:polygon(43% 0,57% 0,90% 100%,10% 100%);
  filter:blur(25px);
  animation:spotlight 4s ease-in-out infinite alternate;
@@ -37,58 +34,47 @@ body.loading{overflow:hidden}
  from{opacity:.45;transform:scaleX(.75)}
  to{opacity:1;transform:scaleX(1.15)}
 }
-
-.loading-particles{
- position:absolute;inset:0;overflow:hidden;pointer-events:none;
-}
+.loading-particles{position:absolute;inset:0;overflow:hidden;pointer-events:none}
 .loading-particles span{
  position:absolute;bottom:-20px;width:4px;height:4px;
  border-radius:50%;background:#ffe6a0;
  box-shadow:0 0 9px 3px #d6a83c;
  animation:particleRise linear infinite;
 }
-.loading-particles span:nth-child(1){left:10%;animation-duration:8s;animation-delay:0s}
+.loading-particles span:nth-child(1){left:10%;animation-duration:8s}
 .loading-particles span:nth-child(2){left:20%;animation-duration:11s;animation-delay:2s}
 .loading-particles span:nth-child(3){left:32%;animation-duration:9s;animation-delay:1s}
 .loading-particles span:nth-child(4){left:43%;animation-duration:12s;animation-delay:3s}
 .loading-particles span:nth-child(5){left:55%;animation-duration:9s;animation-delay:1s}
 .loading-particles span:nth-child(6){left:67%;animation-duration:10s;animation-delay:2s}
-.loading-particles span:nth-child(7){left:78%;animation-duration:12s;animation-delay:0s}
+.loading-particles span:nth-child(7){left:78%;animation-duration:12s}
 .loading-particles span:nth-child(8){left:90%;animation-duration:8s;animation-delay:3s}
 .loading-particles span:nth-child(9){left:25%;animation-duration:13s;animation-delay:4s}
 .loading-particles span:nth-child(10){left:73%;animation-duration:11s;animation-delay:5s}
-
 @keyframes particleRise{
  0%{transform:translateY(0) scale(.5);opacity:0}
  15%{opacity:1}
  85%{opacity:.8}
  100%{transform:translateY(-100vh) scale(1.5);opacity:0}
 }
-
 .loading-content{
  position:relative;z-index:2;
  display:flex;align-items:center;flex-direction:column;
  perspective:1000px;
 }
-
 .loading-emblem{
  width:190px;height:190px;border-radius:50%;
  display:flex;align-items:center;justify-content:center;
  flex-direction:column;position:relative;
  border:2px solid #d9ae50;
  background:radial-gradient(circle at 35% 25%,#4b3712,#100d08 65%,#030303);
- box-shadow:
- 0 0 12px #ffe6a0,
- 0 0 35px #d6a83c99,
- 0 0 85px #c18a2555,
- inset 0 0 25px #d6a83c55;
+ box-shadow:0 0 12px #ffe6a0,0 0 35px #d6a83c99,0 0 85px #c18a2555,inset 0 0 25px #d6a83c55;
  transform-style:preserve-3d;
  animation:logoFloat 3s ease-in-out infinite;
 }
 .loading-emblem::before{
  content:"";position:absolute;inset:9px;border-radius:50%;
- border:1px solid #f4d27d;
- box-shadow:inset 0 0 18px #d6a83c44;
+ border:1px solid #f4d27d;box-shadow:inset 0 0 18px #d6a83c44;
 }
 .loading-emblem::after{
  content:"";position:absolute;inset:-8px;border-radius:50%;
@@ -103,68 +89,28 @@ body.loading{overflow:hidden}
  0%,100%{transform:rotateY(-8deg) translateY(0)}
  50%{transform:rotateY(8deg) translateY(-9px)}
 }
-
-.logo-crown{
- color:#ffe6a0;font-size:25px;margin-bottom:5px;
- text-shadow:0 0 12px #e8bd55;
-}
+.logo-crown{color:#ffe6a0;font-size:25px;margin-bottom:5px;text-shadow:0 0 12px #e8bd55}
 .loading-logo{
- font-size:48px;font-weight:1000;letter-spacing:4px;
- color:#f8d77d;
+ font-size:48px;font-weight:1000;letter-spacing:4px;color:#f8d77d;
  transform:translateZ(25px);
- text-shadow:
- 1px 1px 0 #b47b1d,
- 2px 2px 0 #9b6717,
- 3px 3px 0 #70470e,
- 4px 4px 0 #4d3008,
- 0 0 15px #ffdc80,
- 0 0 35px #c18a25;
+ text-shadow:1px 1px 0 #b47b1d,2px 2px 0 #9b6717,3px 3px 0 #70470e,4px 4px 0 #4d3008,0 0 15px #ffdc80,0 0 35px #c18a25;
 }
-.logo-divider{
- width:85px;height:2px;margin:10px 0 7px;
- background:linear-gradient(90deg,transparent,#ffe6a0,transparent);
-}
-.logo-caption{
- color:#f0d28a;font-size:9px;letter-spacing:3px;
-}
-
-.loading-welcome{
- color:#e8bd55;font-size:12px;letter-spacing:5px;
- margin-top:35px;
-}
+.logo-divider{width:85px;height:2px;margin:10px 0 7px;background:linear-gradient(90deg,transparent,#ffe6a0,transparent)}
+.logo-caption{color:#f0d28a;font-size:9px;letter-spacing:3px}
+.loading-welcome{color:#e8bd55;font-size:12px;letter-spacing:5px;margin-top:35px}
 .loading-name{
  color:#f3ca66;font-size:clamp(25px,5vw,38px);
- font-weight:900;letter-spacing:5px;margin:10px 0;
- text-shadow:0 0 20px #c99a3c;
+ font-weight:900;letter-spacing:5px;margin:10px 0;text-shadow:0 0 20px #c99a3c;
 }
-.loading-line{
- width:100px;height:2px;
- background:linear-gradient(90deg,transparent,#e8bd55,transparent);
- margin:8px auto 20px;
-}
-.loading-message{
- color:#ddd0ad;font-size:12px;letter-spacing:2px;
- margin-bottom:17px;
-}
-.loading-track{
- width:min(300px,80vw);height:8px;
- background:#302514;border:1px solid #856323;
- border-radius:20px;overflow:hidden;
-}
-.loading-progress{
- width:0%;height:100%;border-radius:20px;
- background:linear-gradient(90deg,#9c6b16,#fff0a6,#e8bd55);
- box-shadow:0 0 15px #e8bd55;
-}
-#loadingScreen.start .loading-progress{
- animation:loadingFill 15s linear forwards;
-}
+.loading-line{width:100px;height:2px;background:linear-gradient(90deg,transparent,#e8bd55,transparent);margin:8px auto 20px}
+.loading-message{color:#ddd0ad;font-size:12px;letter-spacing:2px;margin-bottom:17px}
+.loading-track{width:min(300px,80vw);height:8px;background:#302514;border:1px solid #856323;border-radius:20px;overflow:hidden}
+.loading-progress{width:0%;height:100%;border-radius:20px;background:linear-gradient(90deg,#9c6b16,#fff0a6,#e8bd55);box-shadow:0 0 15px #e8bd55}
+#loadingScreen.start .loading-progress{animation:loadingFill 15s linear forwards}
 @keyframes loadingFill{from{width:0%}to{width:100%}}
-.loading-footer{
- color:#a88b4c;font-size:10px;letter-spacing:4px;
- margin-top:20px;
-}
+.loading-footer{color:#a88b4c;font-size:10px;letter-spacing:4px;margin-top:20px}
 
+/* HEADER */
 header{
  padding:18px 6%;display:flex;justify-content:space-between;
  align-items:center;flex-wrap:wrap;gap:12px;background:#0b0b0b;
@@ -175,83 +121,156 @@ nav{display:flex;gap:15px;flex-wrap:wrap}
 nav a{color:white;text-decoration:none;font-size:14px}
 nav a:hover{color:#e8bd55}
 
+/* INTRO */
 .intro{
  padding:65px 20px;text-align:center;
  background:radial-gradient(ellipse at center,#38290d 0%,#15100a 45%,#080808 100%);
  border-bottom:1px solid #59451b;
 }
-.profile-frame{
- width:190px;height:190px;margin:0 auto 22px;padding:6px;
+
+/* NEW FOUR-IN-ONE AZAN AI EMBLEM */
+.brand-orbit{
+ width:230px;height:230px;margin:0 auto 28px;
+ position:relative;display:flex;align-items:center;justify-content:center;
+ perspective:900px;
+}
+.brand-hologram{
+ position:absolute;inset:36px;border-radius:50%;
+ display:flex;align-items:center;justify-content:center;
+ background:radial-gradient(circle,rgba(232,189,85,.16),rgba(10,10,10,.1) 65%,transparent 70%);
+ color:#f6d783;font-size:17px;font-weight:bold;letter-spacing:5px;
+ text-shadow:0 0 12px #e8bd55,0 0 28px #c18a25;
+ animation:holoPulse 2.5s ease-in-out infinite;
+}
+.brand-hologram::before,.brand-hologram::after{
+ content:"";position:absolute;border:1px solid rgba(232,189,85,.4);
+ border-radius:50%;inset:8px;
+}
+.brand-hologram::after{
+ inset:-8px;border-style:dashed;
+ animation:spinReverse 18s linear infinite;
+}
+@keyframes holoPulse{
+ 0%,100%{opacity:.45;transform:scale(.94)}
+ 50%{opacity:1;transform:scale(1.06)}
+}
+.brand-ring{
+ position:absolute;inset:4px;border:2px solid transparent;
+ border-top-color:#ffe6a0;border-right-color:#bd862b;
+ border-bottom-color:#6e4a13;border-left-color:#e8bd55;
  border-radius:50%;
- background:linear-gradient(135deg,#fff0a6,#c18a25,#ffe58a,#8d5d12);
- box-shadow:0 0 25px #d6a83c88,0 0 55px #c18a2544;
+ box-shadow:0 0 12px #e8bd5577,0 0 28px #c18a2544;
+ animation:spinRing 8s linear infinite;
 }
-.profile-frame img{
- width:100%;height:100%;border-radius:50%;
- object-fit:cover;border:3px solid #090909;display:block;
+.brand-ring.second{
+ inset:14px;border-width:1px;border-top-color:#fff0a6;
+ border-right-color:transparent;border-bottom-color:#bd862b;
+ border-left-color:transparent;
+ animation:spinReverse 12s linear infinite;
 }
+.brand-ring.third{
+ inset:-5px;border-width:1px;border-style:dashed;
+ border-top-color:#d6a83c;border-bottom-color:#d6a83c;
+ border-left-color:transparent;border-right-color:transparent;
+ animation:spinRing 22s linear infinite;
+}
+@keyframes spinRing{to{transform:rotate(360deg)}}
+@keyframes spinReverse{to{transform:rotate(-360deg)}}
+
+.brand-sphere{
+ position:absolute;width:145px;height:145px;border-radius:50%;
+ background:
+ radial-gradient(circle at 32% 25%,#fff3bb 0%,#d6a83c 8%,#7b5012 24%,#211607 53%,#050505 72%);
+ box-shadow:inset -15px -12px 28px #000,inset 8px 6px 18px #ffe6a066,0 0 25px #d6a83c88;
+ opacity:.9;
+ animation:sphereTurn 7s ease-in-out infinite alternate;
+}
+.brand-sphere::before{
+ content:"";position:absolute;inset:12px;border-radius:50%;
+ border:1px solid #ffe6a088;
+ box-shadow:0 0 15px #e8bd5577,inset 0 0 15px #e8bd5544;
+}
+.brand-sphere::after{
+ content:"";position:absolute;left:-12px;right:-12px;top:43%;
+ height:22px;border:2px solid #f4d27d;border-radius:50%;
+ transform:rotate(-28deg);
+ box-shadow:0 0 12px #e8bd55;
+}
+@keyframes sphereTurn{
+ from{transform:rotateY(-22deg) rotateX(10deg) scale(.94)}
+ to{transform:rotateY(22deg) rotateX(-10deg) scale(1.04)}
+}
+.brand-core{
+ position:relative;z-index:4;width:104px;height:104px;
+ border-radius:50%;display:flex;align-items:center;justify-content:center;
+ flex-direction:column;
+ background:radial-gradient(circle at 35% 25%,#48340f,#100c06 70%,#030303);
+ border:2px solid #f1d17b;
+ box-shadow:0 0 12px #fff0a6,0 0 30px #d6a83c, inset 0 0 18px #d6a83c77;
+ transform-style:preserve-3d;
+ animation:coreFloat 4s ease-in-out infinite;
+}
+.brand-core::before{
+ content:"";position:absolute;inset:6px;border-radius:50%;
+ border:1px solid #ffe6a0;
+}
+.brand-az{
+ color:#ffe39a;font-size:38px;font-weight:1000;letter-spacing:1px;
+ text-shadow:2px 2px 0 #8b5c14,4px 4px 0 #4b3009,0 0 15px #ffe6a0,0 0 25px #d6a83c;
+ transform:translateZ(18px);
+}
+.brand-core small{
+ color:#f0d28a;font-size:6px;letter-spacing:2px;margin-top:2px;
+}
+@keyframes coreFloat{
+ 0%,100%{transform:translateY(0) rotateY(-7deg)}
+ 50%{transform:translateY(-7px) rotateY(7deg)}
+}
+.brand-spark{
+ position:absolute;width:6px;height:6px;border-radius:50%;
+ background:#fff0a6;box-shadow:0 0 12px 4px #d6a83c;
+ animation:sparkle 2s ease-in-out infinite alternate;
+}
+.brand-spark.one{top:28px;left:55px}
+.brand-spark.two{right:38px;top:65px;animation-delay:.7s}
+.brand-spark.three{bottom:35px;left:45px;animation-delay:1.2s}
+.brand-spark.four{bottom:45px;right:48px;animation-delay:.4s}
+@keyframes sparkle{
+ from{opacity:.2;transform:scale(.5)}
+ to{opacity:1;transform:scale(1.5)}
+}
+
 .intro h2{
  color:#f3ca66;font-size:clamp(30px,5vw,46px);
  letter-spacing:4px;margin:12px 0;text-shadow:0 0 15px #c99a3c66;
 }
-.intro .royal-line{
- width:100px;height:2px;
- background:linear-gradient(90deg,transparent,#e8bd55,transparent);
- margin:18px auto;
-}
-.intro p{
- max-width:680px;margin:0 auto;color:#ded3b9;
- line-height:1.9;font-size:15px;
-}
-.intro .welcome{
- color:#e8bd55;font-size:13px;letter-spacing:3px;
- font-weight:bold;margin-bottom:12px;
-}
+.intro .royal-line{width:100px;height:2px;background:linear-gradient(90deg,transparent,#e8bd55,transparent);margin:18px auto}
+.intro p{max-width:680px;margin:0 auto;color:#ded3b9;line-height:1.9;font-size:15px}
+.intro .welcome{color:#e8bd55;font-size:13px;letter-spacing:3px;font-weight:bold;margin-bottom:12px}
 .intro .intro-tag{
  display:inline-block;margin-top:20px;padding:10px 20px;
  border:1px solid #a77c2d;border-radius:30px;
  color:#f0ce7a;font-size:12px;letter-spacing:2px;
 }
 
-.hero{
- text-align:center;padding:75px 18px;
- background:radial-gradient(ellipse at top,#3b2b0d,#090909 70%)
-}
+/* HERO */
+.hero{text-align:center;padding:75px 18px;background:radial-gradient(ellipse at top,#3b2b0d,#090909 70%)}
 .hero h1{font-size:clamp(34px,6vw,58px);color:#f0c65e;margin:0 0 14px}
 .hero p{color:#ddd;line-height:1.7;max-width:650px;margin:0 auto 25px}
-.btn{
- display:inline-block;background:#e8bd55;color:#111;padding:13px 22px;
- border:0;border-radius:7px;text-decoration:none;font-weight:bold;cursor:pointer
-}
+.btn{display:inline-block;background:#e8bd55;color:#111;padding:13px 22px;border:0;border-radius:7px;text-decoration:none;font-weight:bold;cursor:pointer}
 section{max-width:1100px;margin:auto;padding:40px 20px}
 h2{text-align:center;color:#e8bd55;font-size:29px}
 .sub{text-align:center;color:#aaa;line-height:1.6}
-.grid{
- display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
- gap:15px;margin-top:25px
-}
-.card{
- background:#171717;border:1px solid #5c481e;
- border-radius:12px;padding:20px;text-align:center
-}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px;margin-top:25px}
+.card{background:#171717;border:1px solid #5c481e;border-radius:12px;padding:20px;text-align:center}
 .card h3{color:#f0c65e;margin:10px 0}
 .card p{color:#bbb;font-size:14px;line-height:1.5}
-.card button{
- width:100%;padding:12px;background:#e8bd55;border:0;
- border-radius:6px;font-weight:bold;cursor:pointer;margin-top:10px
-}
+.card button{width:100%;padding:12px;background:#e8bd55;border:0;border-radius:6px;font-weight:bold;cursor:pointer;margin-top:10px}
 .card button:hover,.btn:hover{background:#ffda78}
 .emoji{font-size:32px}
 #styles,#designs{margin-top:30px}
-.back{
- background:#333;color:white;border:1px solid #777;
- padding:10px 15px;border-radius:6px;cursor:pointer
-}
-.preview{
- height:220px;border-radius:8px;padding:15px;
- display:flex;align-items:center;justify-content:center;
- text-align:center;margin-bottom:12px
-}
+.back{background:#333;color:white;border:1px solid #777;padding:10px 15px;border-radius:6px;cursor:pointer}
+.preview{height:220px;border-radius:8px;padding:15px;display:flex;align-items:center;justify-content:center;text-align:center;margin-bottom:12px}
 .preview div{width:100%;padding:12px}
 .preview h3{font-size:23px;margin:12px 0}
 .preview p{font-size:12px}
@@ -261,45 +280,34 @@ h2{text-align:center;color:#e8bd55;font-size:29px}
 .green{background:linear-gradient(140deg,#092b20,#347a50);color:white}
 .purple{background:linear-gradient(140deg,#21103c,#7045a2);color:white}
 .white{background:linear-gradient(140deg,#fff,#ccc);color:#171717}
-.design-card{
- background:#171717;border:1px solid #55421d;border-radius:12px;padding:12px
-}
+.design-card{background:#171717;border:1px solid #55421d;border-radius:12px;padding:12px}
 .design-card h3{color:#e8bd55}
 .design-card p{color:#aaa;font-size:13px}
-.design-card button{
- width:100%;padding:12px;background:#e8bd55;
- border:0;border-radius:6px;font-weight:bold;cursor:pointer
-}
-#selectedBox{
- display:none;background:#211a0c;border:1px solid #e8bd55;
- padding:15px;border-radius:10px;text-align:center;
- margin:20px auto;max-width:650px;color:#f5d276
-}
-form{
- max-width:650px;margin:auto;background:#171717;
- border:1px solid #5c481e;border-radius:14px;padding:25px
-}
+.design-card button{width:100%;padding:12px;background:#e8bd55;border:0;border-radius:6px;font-weight:bold;cursor:pointer}
+#selectedBox{display:none;background:#211a0c;border:1px solid #e8bd55;padding:15px;border-radius:10px;text-align:center;margin:20px auto;max-width:650px;color:#f5d276}
+form{max-width:650px;margin:auto;background:#171717;border:1px solid #5c481e;border-radius:14px;padding:25px}
 label{display:block;margin:15px 0 7px;color:#f0c65e;font-weight:bold}
-input,select,textarea{
- width:100%;padding:13px;border-radius:7px;
- border:1px solid #62532f;background:#0d0d0d;color:white;font-size:15px
-}
+input,select,textarea{width:100%;padding:13px;border-radius:7px;border:1px solid #62532f;background:#0d0d0d;color:white;font-size:15px}
 textarea{min-height:100px}
-form button{
- width:100%;margin-top:20px;padding:15px;background:#e8bd55;
- border:0;border-radius:7px;font-size:16px;font-weight:bold;cursor:pointer
-}
+form button{width:100%;margin-top:20px;padding:15px;background:#e8bd55;border:0;border-radius:7px;font-size:16px;font-weight:bold;cursor:pointer}
 .note{text-align:center;color:#aaa;font-size:13px;line-height:1.6}
 footer{text-align:center;padding:25px;color:#999;border-top:1px solid #3d321b}
+
 @media(max-width:600px){
  header{justify-content:center}
  nav{justify-content:center}
  .hero{padding:55px 15px}
  .intro{padding:45px 18px}
- .profile-frame{width:155px;height:155px}
+ .brand-orbit{width:200px;height:200px;transform:scale(.92)}
+ .brand-sphere{width:125px;height:125px}
+ .brand-core{width:92px;height:92px}
+ .brand-az{font-size:34px}
  .loading-emblem{width:155px;height:155px}
  .loading-logo{font-size:39px}
  .loading-welcome{margin-top:28px}
+}
+@media(prefers-reduced-motion:reduce){
+ .brand-orbit *,#loadingScreen::before,.loading-particles span{animation-duration:0.01ms!important;animation-iteration-count:1!important}
 }
 </style>
 </head>
@@ -312,7 +320,6 @@ footer{text-align:center;padding:25px;color:#999;border-top:1px solid #3d321b}
   <span></span><span></span><span></span><span></span><span></span>
   <span></span><span></span><span></span><span></span><span></span>
  </div>
-
  <div class="loading-content">
   <div class="loading-emblem">
    <div class="logo-crown">♛</div>
@@ -320,14 +327,11 @@ footer{text-align:center;padding:25px;color:#999;border-top:1px solid #3d321b}
    <div class="logo-divider"></div>
    <div class="logo-caption">AI DESIGN STUDIO</div>
   </div>
-
   <div class="loading-welcome">WELCOME TO</div>
   <div class="loading-name">AZAN SAHAB</div>
   <div class="loading-line"></div>
   <div class="loading-message">PREPARING YOUR ROYAL EXPERIENCE</div>
-  <div class="loading-track">
-   <div class="loading-progress"></div>
-  </div>
+  <div class="loading-track"><div class="loading-progress"></div></div>
   <div class="loading-footer">AZAN AI DESIGN STUDIO</div>
  </div>
 </div>
@@ -344,9 +348,24 @@ footer{text-align:center;padding:25px;color:#999;border-top:1px solid #3d321b}
 </header>
 
 <section class="intro" id="introduction">
- <div class="profile-frame">
-  <img src="azan.jpg.jpeg.jpeg.jpeg" alt="Azan Sahab Profile Photo">
+
+ <!-- FOUR-IN-ONE ANIMATED AZAN EMBLEM -->
+ <div class="brand-orbit">
+  <div class="brand-hologram">AI</div>
+  <div class="brand-ring"></div>
+  <div class="brand-ring second"></div>
+  <div class="brand-ring third"></div>
+  <div class="brand-sphere"></div>
+  <div class="brand-core">
+   <div class="brand-az">AZ</div>
+   <small>AZAN STUDIO</small>
+  </div>
+  <span class="brand-spark one"></span>
+  <span class="brand-spark two"></span>
+  <span class="brand-spark three"></span>
+  <span class="brand-spark four"></span>
  </div>
+
  <div class="welcome">WELCOME TO MY OFFICIAL WEBSITE</div>
  <h2>AZAN SAHAB</h2>
  <div class="royal-line"></div>
@@ -434,7 +453,6 @@ footer{text-align:center;padding:25px;color:#999;border-top:1px solid #3d321b}
 window.addEventListener("load",function(){
  const screen=document.getElementById("loadingScreen");
  screen.classList.add("start");
-
  setTimeout(function(){
   screen.classList.add("hide");
   document.body.classList.remove("loading");
